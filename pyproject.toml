@@ -1,0 +1,27 @@
+[project]
+name = "tp-fraude-mobile-money"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "gigiyoyo", email = "yoyo24gigi2@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "catboost>=1.2.10",
+    "lightgbm>=4.7.0",
+    "matplotlib>=3.11.2",
+    "optuna>=5.1.0",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+    "rich>=15.0.0",
+    "scikit-learn>=1.9.1",
+    "shap>=0.54.1",
+]
+
+[project.scripts]
+tp-fraude-mobile-money = "tp_fraude_mobile_money:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"

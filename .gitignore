@@ -1,0 +1,29 @@
+# Environnement Python et uv
+.venv/
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Données : le CSV PaySim fait environ 470 Mo (limite GitHub : 100 Mo par fichier).
+# Elles se téléchargent sur Kaggle (voir README) et se régénèrent avec src/01_preparer.py.
+data/
+
+# Modèles entraînés : régénérés par src/02_entrainer.py
+models/
+
+# Fichiers de travail créés automatiquement par CatBoost
+catboost_info/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Éditeurs et système
+.idea/
+.vscode/
+.DS_Store
+
+# Secrets éventuels (clés API, jetons)
+.env
